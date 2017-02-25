@@ -39,3 +39,6 @@ and after successfull completion run:
 ~/AutoCam/build$ make -j4
 ```
 where *4* is number of cores in your system.
+
+###Finish
+[Run the application](Run)
