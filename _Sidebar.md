@@ -1,8 +1,12 @@
 Availible parameters: 
 --scale=[3]
+
 --minNeighbors=[1]
+
 --scaleFactor=[1.1]
+
 --minFaceHeight=[25]
+
 --aimUpdatePer=[15]
 --faceDetectPer=[1]
 --aimCheckerPeriod=[10]
