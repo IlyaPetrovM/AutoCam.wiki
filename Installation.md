@@ -1,13 +1,25 @@
-Download and install ffmpeg:
+#Linux installation
+1. Download and install ffmpeg:
 
 ```
 sudo apt-get install ffpmeg
 ```
 
-Download and install vlc:
+2. Download and install vlc:
 ```
 sudo apt-get install vlc
 ```
 
-Download and install OpenCV 3.1.0 or higher [tutorial](http://docs.opencv.org/3.1.0/d7/d9f/tutorial_linux_install.html)
+3. Download and install OpenCV 3.1.0 or higher using [Official tutorial](http://docs.opencv.org/3.1.0/d7/d9f/tutorial_linux_install.html)
+
+4. Clone the AutoCam git repo:
+```
+cd ~
+git clone https://github.com/IlyaPetrovM/AutoCam/
+```
+
+5. Make folder **build** inside the AutoCam directory and enter it:
+```bash
+mkdir AutoCam/build
+```  
 
