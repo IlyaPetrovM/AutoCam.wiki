@@ -8,7 +8,7 @@ $ sudo apt-get install ffpmeg
 
 ###Step 2. 
 Download and install vlc:
-```
+```bash
 $ sudo apt-get install vlc
 ```
 
@@ -18,7 +18,7 @@ Download and install OpenCV 3.1.0 or higher using [Official tutorial](http://doc
 ###Step 4. 
 Clone the AutoCam git repo:
 ```
-cd ~
+$ cd ~
 ~/$ git clone https://github.com/IlyaPetrovM/AutoCam/
 ```
 
@@ -31,11 +31,11 @@ Make folder **build** inside the AutoCam directory and enter it:
 
 ###Step 6. 
 Build the project:
-```
+```bash
 ~/AutoCam/build$ cmake ..
 ```
 and after successfull completion run:
-```
+```bash
 ~/AutoCam/build$ make -j4
 ```
 where *4* is number of cores in your system.
