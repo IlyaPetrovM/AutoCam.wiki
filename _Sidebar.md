@@ -1,22 +1,34 @@
 ##Availible parameters
+### For Detector
+* [--cascadeFront](--cascadeFront)
+* [--cascadeProf](--cascadeProf)
 * [--scale](--scale)
 * [--minNeighbors](--minNeighbors)
 * [--scaleFactor](--scaleFactor)
 * [--minFaceHeight](--minFaceHeight)
+
+###Periods
 * [--aimUpdatePer](--aimUpdatePer)
 * [--faceDetectPer](--faceDetectPer)
 * [--aimCheckerPeriod](--aimCheckerPeriod)
+
 * [--detWarningLimit](--detWarningLimit)
 * [--aimEx](--aimEx)
+
+###Result picture
 * [--resultWidth](--resultWidth)
 * [--resultHeight](--resultHeight)
+* [--recordResult](--recordResult)
+
+###Preview
 * [--previewWidth](--previewWidth)
 * [--previewHeight](--previewHeight)
-* [--recordResult](--recordResult)
-* [--writeCropFile](--writeCropFile)
 * [--showResult](--showResult)
 * [--showPreview](--showPreview)
 * [--recordPreview](--recordPreview)
+
+
+###Camera moving
 * [--maxStepX](--maxStepX)
 * [--maxStepY](--maxStepY)
 * [--zoomThr](--zoomThr)
@@ -29,5 +41,6 @@
 * [--streamPreview](--streamPreview)
 * [--recordResult](--recordResult)
 * [--showResult](--showResult)
-* [--cascadeFront](--cascadeFront)
-* [--cascadeProf](--cascadeProf)
+
+
+* [--writeCropFile](--writeCropFile)!
