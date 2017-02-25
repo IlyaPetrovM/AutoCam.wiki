@@ -19,7 +19,7 @@
 * [--resultHeight](--resultHeight)
 * [--recordResult](--recordResult)
 
-###Preview&Visualisation
+###Preview
 * [--previewWidth](--previewWidth)
 * [--previewHeight](--previewHeight)
 * [--showResult](--showResult)
@@ -37,9 +37,11 @@
 ###Streaming
 * [--streamResult](--streamResult)
 * [--streamPreview](--streamPreview)
+
 ###Recording
 * [--recordResult](--recordResult)
 * [--recordPreview](--recordPreview)
+
 ###Misc
 * [--writeLogFile](--writeLogFile)
 * [--writeCropFile](--writeCropFile)!
