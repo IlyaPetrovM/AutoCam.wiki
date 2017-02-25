@@ -1,6 +1,6 @@
 ##Availible parameters
 
-[--scale=[3]]()
+[--scale](--scale)
 
 --minNeighbors=[1]
 
