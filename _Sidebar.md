@@ -1,14 +1,10 @@
 ##Availible parameters
 
-[--scale](--scale)
-
---minNeighbors
-
---scaleFactor
-
---minFaceHeight
-
---aimUpdatePer
+* [--scale](--scale)
+* --minNeighbors
+* --scaleFactor
+* --minFaceHeight
+* --aimUpdatePer
 
 --faceDetectPer
 
