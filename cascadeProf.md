@@ -1,1 +1,1 @@
-Same as [cascadeFront](--cascadeFront)
+Same as [cascadeFront](cascadeFront)
