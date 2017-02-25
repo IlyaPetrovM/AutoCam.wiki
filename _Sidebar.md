@@ -44,4 +44,4 @@
 
 ###Misc
 * [--writeLogFile](--writeLogFile)
-* [--writeCropFile](--writeCropFile)!
+* [--writeCropFile](--writeCropFile) (N/A)
