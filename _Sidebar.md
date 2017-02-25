@@ -3,7 +3,7 @@
 * [--cascadeFront](cascadeFront)
 * [--cascadeProf](cascadeProf)
 * [--scale](scale)
-* [--minNeighbors](--minNeighbors)
+* [--minNeighbors](minNeighbors)
 * [--scaleFactor](--scaleFactor)
 * [--minFaceHeight](--minFaceHeight)
 
