@@ -21,5 +21,15 @@ git clone https://github.com/IlyaPetrovM/AutoCam/
 5. Make folder **build** inside the AutoCam directory and enter it:
 ```bash
 mkdir AutoCam/build
+cd AutoCam/build
 ```  
 
+6. Build the project:
+```
+cmake ..
+```
+and after successfull completion run:
+```
+make -j4
+```
+- where *4* is number of cores in your system.
