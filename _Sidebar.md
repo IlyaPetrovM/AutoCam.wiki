@@ -1,8 +1,8 @@
 ##Availible parameters
 ### Detector
-* [--cascadeFront](--cascadeFront)
-* [--cascadeProf](--cascadeProf)
-* [--scale](--scale)
+* [--cascadeFront](cascadeFront)
+* [--cascadeProf](cascadeProf)
+* [--scale](scale)
 * [--minNeighbors](--minNeighbors)
 * [--scaleFactor](--scaleFactor)
 * [--minFaceHeight](--minFaceHeight)
