@@ -1,5 +1,5 @@
 Availible parameters: 
---scale=[3]
+[--scale=[3]]
 
 --minNeighbors=[1]
 
