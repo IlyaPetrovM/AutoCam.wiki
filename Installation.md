@@ -1,4 +1,4 @@
-#Linux installation
+#Installation on Linux 
 ###Step 1.
 Download and install ffmpeg:
 
