@@ -4,7 +4,7 @@
 * [--cascadeProf](cascadeProf)
 * [--scale](scale)
 * [--minNeighbors](minNeighbors)
-* [--scaleFactor](--scaleFactor)
+* [--scaleFactor](scaleFactor)
 * [--minFaceHeight](--minFaceHeight)
 
 ###Periods
