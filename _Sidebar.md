@@ -1,4 +1,5 @@
-Availible parameters: 
+#Availible parameters: 
+
 [--scale=[3]]
 
 --minNeighbors=[1]
