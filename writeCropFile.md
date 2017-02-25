@@ -1,1 +1,1 @@
-This parameter is not actual from commit af28aa1b
+This parameter is not actual from commit [af28aa](https://github.com/IlyaPetrovM/AutoCam/tree/af28aa1b4b452fcd387022e4858c0d56c8172e06)
