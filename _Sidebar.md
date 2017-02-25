@@ -5,7 +5,7 @@
 * [--scale](scale)
 * [--minNeighbors](minNeighbors)
 * [--scaleFactor](scaleFactor)
-* [--minFaceHeight](--minFaceHeight)
+* [--minFaceHeight](minFaceHeight)
 
 ###Periods
 * [--aimUpdatePer](--aimUpdatePer)
