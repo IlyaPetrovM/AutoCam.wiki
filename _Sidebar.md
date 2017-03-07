@@ -1,5 +1,5 @@
 ##Availible parameters
-### Detector
+### Detection
 * [--cascadeFront](cascadeFront)
 * [--cascadeProf](cascadeProf)
 * [--scale](scale)
@@ -9,11 +9,10 @@
 * [--faceDetectPer](Detection-statistics#facedetper)
 * [--aimUpdatePer](Detection-statistics#aimupdateper)
 
-
-###Periods
-* [--aimCheckerPeriod](--aimCheckerPeriod)
-* [--detWarningLimit](--detWarningLimit)
-* [--aimEx](--aimEx)
+###Re-detection
+* [--aimCheckerPeriod](Re-detection#aimCheckerPeriod)
+* [--detWarningLimit](Re-detection#detWarningLimit)
+* [--aimEx](Re-detection#aimEx)
 
 ###Result picture
 * [--resultWidth](--resultWidth)
