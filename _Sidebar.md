@@ -6,8 +6,8 @@
 * [--minNeighbors](minNeighbors)
 * [--scaleFactor](scaleFactor)
 * [--minFaceHeight](minFaceHeight)
-* [--faceDetectPer](Detection-statistics)
-* [--aimUpdatePer](Detection-statistics)
+* [--faceDetectPer](Detection-statistics#facedetper)
+* [--aimUpdatePer](Detection-statistics#aimupdateper)
 
 
 ###Periods
