@@ -8,7 +8,7 @@
 * [--minFaceHeight](minFaceHeight)
 
 ###Periods
-* [--aimUpdatePer](--aimUpdatePer)
+* [--aimUpdatePer](aimUpdatePer)
 * [--faceDetectPer](--faceDetectPer)
 * [--aimCheckerPeriod](--aimCheckerPeriod)
 * [--detWarningLimit](--detWarningLimit)
