@@ -1,4 +1,4 @@
-##Availible parameters
+## Availible parameters
 ### Detection
 * [--cascadeFront](cascadeFront)
 * [--cascadeProf](cascadeProf)
@@ -9,23 +9,23 @@
 * [--faceDetectPer](Detection-statistics#facedetper)
 * [--aimUpdatePer](Detection-statistics#aimupdateper)
 
-###Re-detection
+### Re-detection
 * [--aimCheckerPeriod](Re-detection#aimCheckerPeriod)
 * [--detWarningLimit](Re-detection#detWarningLimit)
 * [--aimEx](Re-detection#aimEx)
 
-###Result picture
+### Result picture
 * [--resultWidth](--resultWidth)
 * [--resultHeight](--resultHeight)
 * [--recordResult](--recordResult)
 
-###Preview
+### Preview
 * [--previewWidth](--previewWidth)
 * [--previewHeight](--previewHeight)
 * [--showResult](--showResult)
 * [--showPreview](--showPreview)
 
-###Camera moving
+### Camera moving
 * [--maxStepX](--maxStepX)
 * [--maxStepY](--maxStepY)
 * [--zoomThr](--zoomThr)
@@ -34,14 +34,14 @@
 * [--zoomSpeedMax](--zoomSpeedMax)
 * [--zoomSpeedInc](--zoomSpeedInc)
 
-###Streaming
+### Streaming
 * [--streamResult](--streamResult)
 * [--streamPreview](--streamPreview)
 
-###Recording
+### Recording
 * [--recordResult](--recordResult)
 * [--recordPreview](--recordPreview)
 
-###Misc
+### Misc
 * [--writeLogFile](--writeLogFile)
 * [--writeCropFile](--writeCropFile) (N/A)
